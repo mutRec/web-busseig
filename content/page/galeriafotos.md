@@ -5,6 +5,8 @@ subtitle: Algunes fotos de les Immersions...
 
 #### Immersioneta per lliure. Balconet de Sant Pol de Mar (30 de Maig i 28 de Juny de 2026)
 
+Petites immersions a el Balconet.
+
 {{< gallery caption-effect="fade" >}}
   {{< figure thumb="-thumb" link="/img/balconet_01.jpg" >}}
   {{< figure thumb="-thumb" link="/img/balconet_02.jpg" >}}
