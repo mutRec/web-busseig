@@ -5,9 +5,9 @@ date: 2026-12-07
 tags: ["hivern"]
 ---
 
-Després de l'última bussejada a Tossa a finals de setembre, poc m'hagués imaginat que havía estat l'última! ostres... com sempre les coses no sempre surten o sortiràn quan un vol... el tema ha estat certament un mes d'Octubre complicat! primer per la mort de l'estimat Carles Ribot, l'avi Carles :-( (el pare de la Núria). Pobret, va anar molt ràpid, després i coincidint també, amb el trasllat, i adaptació d'en Joan Carlos, l'avi Joan, a adaptar-se a la Residència per gent gran. Finalment a Sanitas Altanova. Va ser dur, especialment per la mare, per haver d'acceptar a deixar-lo a la residència.
+Després de l'última bussejada a **Tossa** a finals de setembre, poc m'hagués imaginat que havía estat l'última! ostres... com sempre les coses no sempre surten o sortiràn quan un vol... el tema ha estat certament un mes d'Octubre complicat! primer per la mort de l'estimat Carles Ribot, l'avi Carles :-( (el pare de la Núria). Pobret, va anar molt ràpid, després i coincidint també, amb el trasllat, i adaptació d'en Joan Carlos, l'avi Joan, a adaptar-se a la Residència per gent gran. Finalment a Sanitas Altanova. Va ser dur, especialment per la mare, per haver d'acceptar a deixar-lo a la residència.
 
-Ostia... tot plegat, una PUTA MERDA de tardor que junt amb molts dies de pluja i temporal marítim ha dificultat moltíssim el trobar un moment i un cap de setmana per fer escapada i bussejar. Impossible!!!
+Ostia... tot plegat, una **PUTA MERDA** de tardor 😥 que junt amb molts dies de pluja i temporal marítim ha dificultat moltíssim el trobar un moment i un cap de setmana per fer escapada i bussejar. Impossible!!!
 
 En fi, arribat el Novembre amb també lio amb adaptació de pare (avi Joan) a Residència, cuidados de la mare (Dolors) molt delicada i baixada temperatura de l'aigua... res... temporada 2026 finiquitada!! llàstima, creia que en podría haver fet una, però al final res de res.
 
